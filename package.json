@@ -1,1 +1,8 @@
-{"name":"webhook-demo","version":"1.0.0","private":true,"scripts":{"start":"node server.js"}}
+{
+  "name": "webhook-demo",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
